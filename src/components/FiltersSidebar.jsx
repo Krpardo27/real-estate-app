@@ -168,7 +168,7 @@ const FiltersSidebar = ({ className = "", onClose }) => {
                   onChange={(event) => updateFilter(key, event.target.value)}
                   className={`min-h-11 w-full rounded-md border px-3 py-2 text-sm text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 disabled:cursor-not-allowed disabled:border-slate-200 disabled:bg-slate-100 disabled:text-slate-500 ${value ? "border-indigo-400 bg-indigo-50/40" : "border-slate-300 bg-white"}`}
                 >
-                  <option value="">Sin preferencia</option>
+                  <option value="">Seleccionar</option>
                   {visibleOptions.map((entry) => (
                     <option key={entry.value} value={entry.value}>
                       {entry.label}
